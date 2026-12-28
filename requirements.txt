@@ -1,0 +1,4 @@
+streamlit==1.68.0
+openpyxl==3.1.5
+# Pin Streamlit's dataframe dependency to the tested version.
+pandas==2.3.3
