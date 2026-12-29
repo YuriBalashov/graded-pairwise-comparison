@@ -1,5 +1,9 @@
 # Graded Pairwise Comparison (GPC)
 
+**[Launch GPC in your browser](https://graded-pairwise-comparison.streamlit.app/)** · [Demo workbook](examples/GPC_demo_EN-RU.xlsx) · [Quick start (PDF)](docs/Quick_Start.pdf)
+
+No account or installation is required for the public demo. Use only the sample or other nonconfidential material.
+
 Compare two translations of the same source, record how strongly you prefer one and add a comment when the score needs an explanation. GPC runs in your browser. The English–Russian workbook is just an example. You can use other language pairs.
 
 **Yuri Balashov · Linguistic Consultant**  
@@ -7,7 +11,7 @@ Version 1.0.0 · Python 3.12 · Streamlit · [MIT License](LICENSE)
 
 ## Try GPC
 
-1. [Run the app locally](#run-locally) or use an approved link from your organizer. Click **Download demo workbook** for [six synthetic examples](examples/GPC_demo_EN-RU.xlsx). You can try the controls without knowing Russian.
+1. [Open the public demo](https://graded-pairwise-comparison.streamlit.app/), [run GPC locally](#run-locally) or use the link provided by your organizer. Click **Download demo workbook** for [six synthetic examples](examples/GPC_demo_EN-RU.xlsx). You can try the controls without knowing Russian.
 2. Upload the unchanged file under **Choose Excel workbook**. On the five-point scale, move left for A or right for B. One step means better and two mean much better. Leave the slider at zero if you have no preference.
 3. Click **Record judgment** even for zero, then **Next**. A centered slider alone leaves a new pair unscored. In the example, ID 102 has identical translations. Try recording a tie there.
 4. Choose **Download progress JSON** before leaving. Verify that the file was saved. There is no autosave. To resume, upload the exact original workbook, select the latest matching JSON in the sidebar before scoring and confirm **Restore this review**.
